@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v33.4.1` (2026-11-26)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-01
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 23,807 · **Forks**: 2,810 · **Open issues**: 2,631 · **Contributors**: 504
+- **Stars**: 23,813 · **Forks**: 2,809 · **Open issues**: 2,632 · **Contributors**: 504
 
 ## Totals (cumulative)
 
-- **Releases**: 1633 · **Merged PRs**: 3637 · **Open PRs**: 2 · **Closed issues**: 2628 · **Open issues**: 3 · **Commits**: 5630
+- **Releases**: 1633 · **Merged PRs**: 3638 · **Open PRs**: 2 · **Closed issues**: 2629 · **Open issues**: 3 · **Commits**: 5631
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 9 | 46 | 2 | 16 | 3 | 59 |
-| last60d | 2026-10-01 | 16 | 86 | 2 | 22 | 3 | 111 |
-| 90d | 2026-09-01 | 22 | 110 | 2 | 36 | 3 | 155 |
-| last180d | 2026-06-03 | 77 | 296 | 2 | 92 | 3 | 530 |
-| 360d | 2025-12-05 | 100 | 590 | 2 | 229 | 3 | 920 |
-| last720d | 2024-12-10 | 100 | 977 | 2 | 598 | 3 | 1616 |
+| 30d | 2026-11-01 | 9 | 45 | 2 | 17 | 3 | 60 |
+| last60d | 2026-10-02 | 16 | 84 | 2 | 23 | 3 | 112 |
+| 90d | 2026-09-02 | 21 | 110 | 2 | 37 | 3 | 156 |
+| last180d | 2026-06-04 | 77 | 295 | 2 | 93 | 3 | 531 |
+| 360d | 2025-12-06 | 100 | 591 | 2 | 230 | 3 | 921 |
+| last720d | 2024-12-11 | 100 | 977 | 2 | 594 | 3 | 1617 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for oh-my-posh lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:53:50Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:08:19Z._
