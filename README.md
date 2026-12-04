@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v33.4.2` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-04
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 23,822 · **Forks**: 2,809 · **Open issues**: 2,632 · **Contributors**: 504
+- **Stars**: 23,830 · **Forks**: 2,809 · **Open issues**: 2,632 · **Contributors**: 504
 
 ## Totals (cumulative)
 
-- **Releases**: 1634 · **Merged PRs**: 3639 · **Open PRs**: 1 · **Closed issues**: 2632 · **Open issues**: 0 · **Commits**: 5634
+- **Releases**: 1634 · **Merged PRs**: 3641 · **Open PRs**: 1 · **Closed issues**: 2632 · **Open issues**: 0 · **Commits**: 5636
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 10 | 43 | 1 | 20 | 0 | 63 |
-| last60d | 2026-10-04 | 16 | 82 | 1 | 26 | 0 | 115 |
-| 90d | 2026-09-04 | 22 | 110 | 1 | 40 | 0 | 159 |
-| last180d | 2026-06-06 | 78 | 296 | 1 | 96 | 0 | 534 |
-| 360d | 2025-12-08 | 100 | 589 | 1 | 230 | 0 | 924 |
-| last720d | 2024-12-13 | 100 | 973 | 1 | 596 | 0 | 1617 |
+| 30d | 2026-11-04 | 10 | 43 | 1 | 19 | 0 | 65 |
+| last60d | 2026-10-05 | 16 | 84 | 1 | 26 | 0 | 117 |
+| 90d | 2026-09-05 | 22 | 110 | 1 | 40 | 0 | 161 |
+| last180d | 2026-06-07 | 78 | 298 | 1 | 96 | 0 | 536 |
+| 360d | 2025-12-09 | 100 | 589 | 1 | 230 | 0 | 926 |
+| last720d | 2024-12-14 | 100 | 971 | 1 | 593 | 0 | 1616 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for oh-my-posh lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:22:03Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:45:13Z._
