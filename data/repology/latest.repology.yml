@@ -1,4 +1,28 @@
 - repo: aur
+  srcname: oh-my-posh
+  binname: oh-my-posh
+  visiblename: oh-my-posh
+  version: 33.4.2
+  origversion: 33.4.2-1
+  status: newest
+  summary: A prompt theme engine for any shell.
+  maintainers:
+    - wszqkzqk@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: oh-my-posh-bin
+  binname: oh-my-posh-bin
+  visiblename: oh-my-posh-bin
+  version: 33.4.2
+  origversion: 33.4.2-1
+  status: newest
+  summary: A prompt theme engine for any shell.
+  maintainers:
+    - kamack38@aur
+  licenses:
+    - MIT
+- repo: aur
   srcname: oh-my-posh-git
   binname: oh-my-posh-git
   visiblename: oh-my-posh-git
@@ -13,9 +37,9 @@
 - repo: chocolatey
   binname: oh-my-posh
   visiblename: Oh-My-Posh
-  version: 33.2.0
+  version: 33.4.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Oh my Posh is a custom prompt engine for any shell that has the ability to adjust the prompt string with a function or variable.
 - repo: fedora_42
   subrepo: updates
@@ -65,30 +89,6 @@
     - Apache-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-DFS-2016 AND (FTL OR GPL-2.0-or-later)
   categories:
     - Unspecified
-- repo: aur
-  srcname: oh-my-posh
-  binname: oh-my-posh
-  visiblename: oh-my-posh
-  version: 33.4.0
-  origversion: 33.4.0-1
-  status: outdated
-  summary: A prompt theme engine for any shell.
-  maintainers:
-    - wszqkzqk@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: oh-my-posh-bin
-  binname: oh-my-posh-bin
-  visiblename: oh-my-posh-bin
-  version: 33.4.1
-  origversion: 33.4.1-1
-  status: newest
-  summary: A prompt theme engine for any shell.
-  maintainers:
-    - kamack38@aur
-  licenses:
-    - MIT
 - repo: fedora_44
   subrepo: release
   srcname: oh-my-posh
@@ -140,7 +140,7 @@
 - repo: homebrew
   srcname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.1
+  version: 33.4.2
   origversion: null
   status: newest
   summary: Prompt theme engine for any shell
@@ -151,23 +151,11 @@
   origversion: null
   status: rolling
   summary: Prompt theme engine for any shell
-- repo: pkgsrc_2026_3
-  srcname: shells/oh-my-posh
-  binname: oh-my-posh
-  visiblename: shells/oh-my-posh
-  version: 31.3.0
-  origversion: 31.3.0nb2
-  status: outdated
-  summary: Prompt theme engine for any shell
-  maintainers:
-    - pin@netbsd.org
-  categories:
-    - shells
 - repo: macports
   srcname: sysutils/oh-my-posh
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.1
+  version: 33.4.2
   origversion: null
   status: newest
   summary: A prompt theme engine for any shell.
@@ -182,9 +170,9 @@
   srcname: mingw-w64-oh-my-posh
   binname: mingw-w64-clang-x86_64-oh-my-posh
   visiblename: mingw-w64-clang-x86_64-oh-my-posh
-  version: 33.4.0
-  origversion: 33.4.0-1
-  status: outdated
+  version: 33.4.2
+  origversion: 33.4.2-1
+  status: newest
   summary: A prompt theme engine for any shell (mingw-w64)
   licenses:
     - spdx:MIT
@@ -192,9 +180,9 @@
   srcname: mingw-w64-oh-my-posh
   binname: mingw-w64-clang-aarch64-oh-my-posh
   visiblename: mingw-w64-clang-aarch64-oh-my-posh
-  version: 33.4.0
-  origversion: 33.4.0-1
-  status: outdated
+  version: 33.4.2
+  origversion: 33.4.2-1
+  status: newest
   summary: A prompt theme engine for any shell (mingw-w64)
   licenses:
     - spdx:MIT
@@ -202,9 +190,9 @@
   srcname: mingw-w64-oh-my-posh
   binname: mingw-w64-ucrt-x86_64-oh-my-posh
   visiblename: mingw-w64-ucrt-x86_64-oh-my-posh
-  version: 33.4.0
-  origversion: 33.4.0-1
-  status: outdated
+  version: 33.4.2
+  origversion: 33.4.2-1
+  status: newest
   summary: A prompt theme engine for any shell (mingw-w64)
   licenses:
     - spdx:MIT
@@ -268,10 +256,22 @@
     - oli@olillin.com
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: oh-my-posh
   visiblename: oh-my-posh
   version: 32.0.0
+  origversion: null
+  status: outdated
+  summary: Prompt theme engine for any shell
+  maintainers:
+    - lucperkins@gmail.com
+    - oli@olillin.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: oh-my-posh
+  visiblename: oh-my-posh
+  version: 33.4.1
   origversion: null
   status: outdated
   summary: Prompt theme engine for any shell
@@ -284,8 +284,8 @@
   srcname: oh-my-posh-git
   binname: oh-my-posh-git
   visiblename: oh-my-posh-git
-  version: ae069966
-  origversion: ae069966-2
+  version: 1fc7ac89
+  origversion: 1fc7ac89-2
   status: rolling
   summary: A prompt theme engine for any shell
   maintainers:
@@ -302,13 +302,25 @@
     - pin@netbsd.org
   categories:
     - shells
+- repo: pkgsrc_2026_3
+  srcname: shells/oh-my-posh
+  binname: oh-my-posh
+  visiblename: shells/oh-my-posh
+  version: 31.3.0
+  origversion: 31.3.0nb2
+  status: outdated
+  summary: Prompt theme engine for any shell
+  maintainers:
+    - pin@netbsd.org
+  categories:
+    - shells
 - repo: pkgsrc_current
   srcname: shells/oh-my-posh
   binname: oh-my-posh
   visiblename: shells/oh-my-posh
-  version: 33.4.0
-  origversion: null
-  status: outdated
+  version: 33.4.2
+  origversion: 33.4.2nb1
+  status: newest
   summary: Prompt theme engine for any shell
   maintainers:
     - pin@netbsd.org
@@ -318,7 +330,7 @@
   subrepo: main
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.1
+  version: 33.4.2
   origversion: null
   status: newest
   licenses:
@@ -326,7 +338,7 @@
 - repo: t2
   srcname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.1
+  version: 33.4.2
   origversion: null
   status: newest
   summary: Shell prompt theme engine
@@ -340,7 +352,7 @@
   srcname: oh-my-posh
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.1
+  version: 33.4.2
   origversion: null
   status: newest
   summary: A prompt theme engine for any shell.
