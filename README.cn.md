@@ -48,7 +48,7 @@ x install oh-my-posh
 
 ## 流行度
 
-- **Star**: 23,859 · **Fork**: 2,812 · **开放 issue**: 2,633 · **贡献者**: 504
+- **Star**: 23,864 · **Fork**: 2,812 · **开放 issue**: 2,633 · **贡献者**: 504
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install oh-my-posh
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 9 | 36 | 6 | 15 | 1 | 55 |
-| last60d | 2026-10-12 | 13 | 73 | 6 | 24 | 1 | 103 |
-| 90d | 2026-09-12 | 19 | 107 | 6 | 32 | 1 | 144 |
-| last180d | 2026-06-14 | 76 | 294 | 6 | 91 | 1 | 533 |
-| 360d | 2025-12-16 | 100 | 581 | 6 | 223 | 1 | 910 |
-| last720d | 2024-12-21 | 100 | 964 | 6 | 584 | 1 | 1599 |
+| 30d | 2026-11-12 | 9 | 35 | 6 | 15 | 1 | 55 |
+| last60d | 2026-10-13 | 12 | 73 | 6 | 24 | 1 | 103 |
+| 90d | 2026-09-13 | 19 | 102 | 6 | 31 | 1 | 144 |
+| last180d | 2026-06-15 | 76 | 294 | 6 | 91 | 1 | 533 |
+| 360d | 2025-12-17 | 100 | 580 | 6 | 221 | 1 | 910 |
+| last720d | 2024-12-22 | 100 | 960 | 6 | 581 | 1 | 1599 |
 
 ## Release 资产
 
@@ -90,16 +90,6 @@ x install oh-my-posh
 | [themes.zip](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.2/themes.zip) | 151.3 KiB | `other` |
 | [version.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.2/version.txt) | 8 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/oh-my-posh) 上共有 **30** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `33.4.2` | ✅ latest |
-| Fedora rawhide | `30.5.0` | ⚠️ outdated |
-| Nix unstable | `33.4.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 oh-my-posh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `oh-my-posh` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +99,4 @@ oh-my-posh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T17:11:15Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:40:30Z._

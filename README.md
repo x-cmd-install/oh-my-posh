@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,859 · **Forks**: 2,812 · **Open issues**: 2,633 · **Contributors**: 504
+- **Stars**: 23,864 · **Forks**: 2,812 · **Open issues**: 2,633 · **Contributors**: 504
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 9 | 36 | 6 | 15 | 1 | 55 |
-| last60d | 2026-10-12 | 13 | 73 | 6 | 24 | 1 | 103 |
-| 90d | 2026-09-12 | 19 | 107 | 6 | 32 | 1 | 144 |
-| last180d | 2026-06-14 | 76 | 294 | 6 | 91 | 1 | 533 |
-| 360d | 2025-12-16 | 100 | 581 | 6 | 223 | 1 | 910 |
-| last720d | 2024-12-21 | 100 | 964 | 6 | 584 | 1 | 1599 |
+| 30d | 2026-11-12 | 9 | 35 | 6 | 15 | 1 | 55 |
+| last60d | 2026-10-13 | 12 | 73 | 6 | 24 | 1 | 103 |
+| 90d | 2026-09-13 | 19 | 102 | 6 | 31 | 1 | 144 |
+| last180d | 2026-06-15 | 76 | 294 | 6 | 91 | 1 | 533 |
+| 360d | 2025-12-17 | 100 | 580 | 6 | 221 | 1 | 910 |
+| last720d | 2024-12-22 | 100 | 960 | 6 | 581 | 1 | 1599 |
 
 ## Release assets
 
@@ -90,16 +90,6 @@ Lowest-scoring checks:
 | [themes.zip](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.2/themes.zip) | 151.3 KiB | `other` |
 | [version.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.2/version.txt) | 8 B | `other` |
 
-## Distribution status
-
-Reported by **30** distros on [repology.org](https://repology.org/project/oh-my-posh). **12** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `33.4.2` | ✅ latest |
-| Fedora rawhide | `30.5.0` | ⚠️ outdated |
-| Nix unstable | `33.4.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for oh-my-posh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oh-my-posh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +99,4 @@ Install metadata for oh-my-posh lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:11:15Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:40:29Z._
