@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,882 · **Forks**: 2,812 · **Open issues**: 2,633 · **Contributors**: 504
+- **Stars**: 23,883 · **Forks**: 2,812 · **Open issues**: 2,633 · **Contributors**: 504
 
 ## Totals (cumulative)
 
-- **Releases**: 1634 · **Merged PRs**: 3644 · **Open PRs**: 5 · **Closed issues**: 2632 · **Open issues**: 1 · **Commits**: 5639
+- **Releases**: 1634 · **Merged PRs**: 3644 · **Open PRs**: 6 · **Closed issues**: 2632 · **Open issues**: 1 · **Commits**: 5639
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 8 | 30 | 5 | 12 | 1 | 34 |
-| last60d | 2026-10-17 | 12 | 67 | 5 | 24 | 1 | 81 |
-| 90d | 2026-09-17 | 18 | 99 | 5 | 31 | 1 | 141 |
-| last180d | 2026-06-19 | 74 | 286 | 5 | 91 | 1 | 519 |
-| 360d | 2025-12-21 | 100 | 576 | 5 | 219 | 1 | 901 |
-| last720d | 2024-12-26 | 100 | 960 | 5 | 579 | 1 | 1593 |
+| 30d | 2026-11-17 | 8 | 26 | 6 | 12 | 1 | 34 |
+| last60d | 2026-10-18 | 12 | 67 | 6 | 24 | 1 | 81 |
+| 90d | 2026-09-18 | 18 | 99 | 6 | 31 | 1 | 141 |
+| last180d | 2026-06-20 | 74 | 285 | 6 | 90 | 1 | 519 |
+| 360d | 2025-12-22 | 100 | 576 | 6 | 218 | 1 | 901 |
+| last720d | 2024-12-27 | 100 | 960 | 6 | 579 | 1 | 1593 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for oh-my-posh lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:26:51Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:55:45Z._
