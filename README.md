@@ -14,11 +14,11 @@ x install oh-my-posh
 
 ## Code insight
 
-Total: **138,648** lines of code across **851** files in the top 5 languages.
+Total: **138,800** lines of code across **852** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 79,726 | 9,258 | 14,423 | 630 |
+| Go | 79,933 | 9,294 | 14,460 | 631 |
 | Json | 46,454 | 0 | 6 | 152 |
 | JavaScript | 6,647 | 1,373 | 839 | 55 |
 | PowerShell | 1,361 | 318 | 237 | 6 |
@@ -42,53 +42,53 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v33.4.3` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Latest**: `v33.4.4` (2026-12-22)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 23,900 · **Forks**: 2,813 · **Open issues**: 2,635 · **Contributors**: 504
+- **Stars**: 23,904 · **Forks**: 2,812 · **Open issues**: 2,635 · **Contributors**: 508
 
 ## Totals (cumulative)
 
-- **Releases**: 1635 · **Merged PRs**: 3649 · **Open PRs**: 9 · **Closed issues**: 2632 · **Open issues**: 3 · **Commits**: 5644
+- **Releases**: 1636 · **Merged PRs**: 3660 · **Open PRs**: 2 · **Closed issues**: 2632 · **Open issues**: 3 · **Commits**: 5656
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 6 | 21 | 9 | 4 | 3 | 13 |
-| last60d | 2026-10-23 | 11 | 64 | 9 | 24 | 3 | 84 |
-| 90d | 2026-09-23 | 19 | 102 | 9 | 29 | 3 | 137 |
-| last180d | 2026-06-25 | 74 | 277 | 9 | 90 | 3 | 506 |
-| 360d | 2025-12-27 | 100 | 572 | 9 | 211 | 3 | 858 |
-| last720d | 2025-01-01 | 100 | 962 | 9 | 576 | 3 | 1598 |
+| 30d | 2026-11-23 | 6 | 27 | 2 | 4 | 3 | 25 |
+| last60d | 2026-10-24 | 12 | 75 | 2 | 23 | 3 | 96 |
+| 90d | 2026-09-24 | 20 | 113 | 2 | 29 | 3 | 149 |
+| last180d | 2026-06-26 | 75 | 284 | 2 | 90 | 3 | 518 |
+| 360d | 2025-12-28 | 100 | 582 | 2 | 211 | 3 | 870 |
+| last720d | 2025-01-02 | 100 | 973 | 2 | 575 | 3 | 1607 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/checksums.txt) | 846 B | `other` |
-| [checksums.txt.sig](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/checksums.txt.sig) | 64 B | `other` |
-| [install-arm64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/install-arm64.appinstaller) | 592 B | `other` |
-| [install-arm64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/install-arm64.msix) | 5.3 MiB | `other` |
-| [install-x64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/install-x64.appinstaller) | 586 B | `other` |
-| [install-x64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/install-x64.msix) | 5.9 MiB | `other` |
-| [oh-my-posh-33.4.3-deps.tar.xz](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/oh-my-posh-33.4.3-deps.tar.xz) | 34.1 MiB | `other` |
-| [posh-android-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-android-arm) | 13.6 MiB | `other` |
-| [posh-darwin-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-darwin-amd64) | 14.3 MiB | `native/darwin/x64` |
-| [posh-darwin-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-darwin-arm64) | 13.4 MiB | `native/darwin/arm64` |
-| [posh-freebsd-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-freebsd-amd64) | 13.9 MiB | `other` |
-| [posh-freebsd-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-freebsd-arm) | 13.5 MiB | `other` |
-| [posh-freebsd-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-freebsd-arm64) | 12.9 MiB | `other` |
-| [posh-linux-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-linux-amd64) | 14.0 MiB | `native/linux/x64` |
-| [posh-linux-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-linux-arm) | 13.6 MiB | `native/linux/arm` |
-| [posh-linux-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-linux-arm64) | 13.1 MiB | `native/linux/arm64` |
-| [posh-windows-amd64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-windows-amd64.exe) | 14.5 MiB | `native/win/x64` |
-| [posh-windows-arm64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/posh-windows-arm64.exe) | 13.3 MiB | `native/win/arm64` |
-| [themes.zip](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/themes.zip) | 151.3 KiB | `other` |
-| [version.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.3/version.txt) | 8 B | `other` |
+| [checksums.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/checksums.txt) | 846 B | `other` |
+| [checksums.txt.sig](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/checksums.txt.sig) | 64 B | `other` |
+| [install-arm64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/install-arm64.appinstaller) | 592 B | `other` |
+| [install-arm64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/install-arm64.msix) | 5.3 MiB | `other` |
+| [install-x64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/install-x64.appinstaller) | 586 B | `other` |
+| [install-x64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/install-x64.msix) | 5.9 MiB | `other` |
+| [oh-my-posh-33.4.4-deps.tar.xz](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/oh-my-posh-33.4.4-deps.tar.xz) | 34.2 MiB | `other` |
+| [posh-android-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-android-arm) | 13.6 MiB | `other` |
+| [posh-darwin-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-darwin-amd64) | 14.3 MiB | `native/darwin/x64` |
+| [posh-darwin-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-darwin-arm64) | 13.4 MiB | `native/darwin/arm64` |
+| [posh-freebsd-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-freebsd-amd64) | 13.9 MiB | `other` |
+| [posh-freebsd-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-freebsd-arm) | 13.5 MiB | `other` |
+| [posh-freebsd-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-freebsd-arm64) | 12.9 MiB | `other` |
+| [posh-linux-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-linux-amd64) | 14.0 MiB | `native/linux/x64` |
+| [posh-linux-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-linux-arm) | 13.6 MiB | `native/linux/arm` |
+| [posh-linux-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-linux-arm64) | 13.1 MiB | `native/linux/arm64` |
+| [posh-windows-amd64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-windows-amd64.exe) | 14.5 MiB | `native/win/x64` |
+| [posh-windows-arm64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/posh-windows-arm64.exe) | 13.3 MiB | `native/win/arm64` |
+| [themes.zip](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/themes.zip) | 151.3 KiB | `other` |
+| [version.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.4.4/version.txt) | 8 B | `other` |
 
 ## Improve this data
 
@@ -99,4 +99,4 @@ Install metadata for oh-my-posh lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:15:43Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:57:28Z._
