@@ -14,14 +14,14 @@ x install oh-my-posh
 
 ## 代码洞察
 
-合计: **141,424** 行代码（覆盖前 5 种语言、共 **887** 个文件）。
+合计: **141,508** 行代码（覆盖前 5 种语言、共 **888** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 81,170 | 9,343 | 14,734 | 646 |
+| Go | 81,206 | 9,351 | 14,757 | 645 |
 | Json | 46,545 | 0 | 6 | 152 |
-| JavaScript | 7,481 | 1,366 | 1,001 | 70 |
-| Css | 1,460 | 173 | 263 | 13 |
+| JavaScript | 7,530 | 1,369 | 1,008 | 71 |
+| Css | 1,459 | 174 | 262 | 14 |
 | PowerShell | 1,361 | 318 | 237 | 6 |
 
 ## OpenSSF Scorecard 评分
@@ -42,53 +42,53 @@ x install oh-my-posh
 
 ## 发布
 
-- **最新版本**: `v33.5.1` (2026-12-25)
-- **最近提交**: 2026-12-25
+- **最新版本**: `v33.6.1` (2026-12-26)
+- **最近提交**: 2026-12-26
 - **Release 含资产**: 20 个
 
 ## 流行度
 
-- **Star**: 23,918 · **Fork**: 2,814 · **开放 issue**: 2,635 · **贡献者**: 509
+- **Star**: 23,925 · **Fork**: 2,816 · **开放 issue**: 2,636 · **贡献者**: 511
 
 ## 累计统计
 
-- **发布数**: 1638 · **已合并 PR**: 3671 · **开放 PR**: 5 · **已关闭 issue**: 2632 · **开放 issue**: 3 · **提交数**: 5682
+- **发布数**: 1640 · **已合并 PR**: 3683 · **开放 PR**: 7 · **已关闭 issue**: 2633 · **开放 issue**: 3 · **提交数**: 5697
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 6 | 33 | 4 | 2 | 3 | 51 |
-| last60d | 2026-10-27 | 14 | 85 | 5 | 22 | 3 | 122 |
-| 90d | 2026-09-27 | 22 | 122 | 5 | 29 | 3 | 175 |
-| last180d | 2026-06-29 | 76 | 293 | 5 | 89 | 3 | 544 |
-| 360d | 2025-12-31 | 100 | 563 | 5 | 203 | 3 | 896 |
-| last720d | 2025-01-05 | 100 | 984 | 5 | 572 | 3 | 1629 |
+| 30d | 2026-11-27 | 7 | 45 | 6 | 3 | 3 | 66 |
+| last60d | 2026-10-28 | 16 | 95 | 7 | 22 | 3 | 137 |
+| 90d | 2026-09-28 | 24 | 134 | 7 | 29 | 3 | 190 |
+| last180d | 2026-06-30 | 78 | 304 | 7 | 90 | 3 | 559 |
+| 360d | 2026-01-01 | 100 | 565 | 7 | 203 | 3 | 911 |
+| last720d | 2025-01-06 | 100 | 995 | 7 | 572 | 3 | 1644 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/checksums.txt) | 846 B | `other` |
-| [checksums.txt.sig](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/checksums.txt.sig) | 64 B | `other` |
-| [install-arm64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/install-arm64.appinstaller) | 592 B | `other` |
-| [install-arm64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/install-arm64.msix) | 5.2 MiB | `other` |
-| [install-x64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/install-x64.appinstaller) | 586 B | `other` |
-| [install-x64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/install-x64.msix) | 5.9 MiB | `other` |
-| [oh-my-posh-33.5.1-deps.tar.xz](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/oh-my-posh-33.5.1-deps.tar.xz) | 34.0 MiB | `other` |
-| [posh-android-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-android-arm) | 13.5 MiB | `other` |
-| [posh-darwin-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-darwin-amd64) | 14.3 MiB | `native/darwin/x64` |
-| [posh-darwin-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-darwin-arm64) | 13.3 MiB | `native/darwin/arm64` |
-| [posh-freebsd-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-freebsd-amd64) | 13.8 MiB | `other` |
-| [posh-freebsd-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-freebsd-arm) | 13.5 MiB | `other` |
-| [posh-freebsd-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-freebsd-arm64) | 12.8 MiB | `other` |
-| [posh-linux-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-linux-amd64) | 13.9 MiB | `native/linux/x64` |
-| [posh-linux-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-linux-arm) | 13.5 MiB | `native/linux/arm` |
-| [posh-linux-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-linux-arm64) | 12.9 MiB | `native/linux/arm64` |
-| [posh-windows-amd64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-windows-amd64.exe) | 14.4 MiB | `native/win/x64` |
-| [posh-windows-arm64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/posh-windows-arm64.exe) | 13.2 MiB | `native/win/arm64` |
-| [themes.zip](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/themes.zip) | 151.3 KiB | `other` |
-| [version.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.5.1/version.txt) | 8 B | `other` |
+| [checksums.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/checksums.txt) | 846 B | `other` |
+| [checksums.txt.sig](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/checksums.txt.sig) | 64 B | `other` |
+| [install-arm64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/install-arm64.appinstaller) | 592 B | `other` |
+| [install-arm64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/install-arm64.msix) | 5.2 MiB | `other` |
+| [install-x64.appinstaller](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/install-x64.appinstaller) | 586 B | `other` |
+| [install-x64.msix](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/install-x64.msix) | 5.9 MiB | `other` |
+| [oh-my-posh-33.6.1-deps.tar.xz](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/oh-my-posh-33.6.1-deps.tar.xz) | 34.0 MiB | `other` |
+| [posh-android-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-android-arm) | 13.5 MiB | `other` |
+| [posh-darwin-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-darwin-amd64) | 14.3 MiB | `native/darwin/x64` |
+| [posh-darwin-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-darwin-arm64) | 13.3 MiB | `native/darwin/arm64` |
+| [posh-freebsd-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-freebsd-amd64) | 13.8 MiB | `other` |
+| [posh-freebsd-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-freebsd-arm) | 13.5 MiB | `other` |
+| [posh-freebsd-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-freebsd-arm64) | 12.8 MiB | `other` |
+| [posh-linux-amd64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-linux-amd64) | 13.9 MiB | `native/linux/x64` |
+| [posh-linux-arm](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-linux-arm) | 13.5 MiB | `native/linux/arm` |
+| [posh-linux-arm64](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-linux-arm64) | 12.9 MiB | `native/linux/arm64` |
+| [posh-windows-amd64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-windows-amd64.exe) | 14.4 MiB | `native/win/x64` |
+| [posh-windows-arm64.exe](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-windows-arm64.exe) | 13.2 MiB | `native/win/arm64` |
+| [themes.zip](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/themes.zip) | 151.3 KiB | `other` |
+| [version.txt](https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/version.txt) | 8 B | `other` |
 
 ## 改进这些数据
 
@@ -99,4 +99,4 @@ oh-my-posh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:46:40Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:39:57Z._
