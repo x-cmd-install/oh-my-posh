@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 846,
       "digest": "sha256:89d5b3dd7261237524d451da358e53deee0b56c441e283c1ed8ce7541234191e",
-      "download_count": 188,
+      "download_count": 306,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:43Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:83ac41ced5278f670dad631eb8369ae1f6e8f4d34ce8e9f68d5e8ea3b4c08a76",
-      "download_count": 45,
+      "download_count": 64,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:43Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/checksums.txt.sig"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 592,
       "digest": "sha256:47ed7960087081f22fc741b2d60721614c42b899cef74d0ecbbf0424a6529adf",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:43Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/install-arm64.appinstaller"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5499043,
       "digest": "sha256:1e585e2676d98178c58eff2d2595e62de61ea3575acaab98a981e37e99a591ec",
-      "download_count": 830,
+      "download_count": 1219,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:53Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/install-arm64.msix"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 586,
       "digest": "sha256:dcc397ea4ba958b9935d35b2056dad9d8c0fbaef167ab5656c466d00e1173983",
-      "download_count": 21,
+      "download_count": 28,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:43Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/install-x64.appinstaller"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6158384,
       "digest": "sha256:6310feb958ec26f61e72522e0e0afa87093bbcd64ef725aef93f5bb8ec8c81ed",
-      "download_count": 14492,
+      "download_count": 22727,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:51Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/install-x64.msix"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 35630540,
       "digest": "sha256:1ba895ddf6ccc7d678fec16f8e5e5e5cb1818b80ae5bc0d18ae76aa6716e1522",
-      "download_count": 15,
+      "download_count": 18,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:47Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/oh-my-posh-33.6.1-deps.tar.xz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 14157748,
       "digest": "sha256:9a453b89e96c694dd017ea93b179da1ae8f67913f4e956818ef186d300d1521a",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:46Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-android-arm"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 14948704,
       "digest": "sha256:021c39e726018e409238d81394ad20e8667f4334107b7751064f35b2becb7897",
-      "download_count": 90,
+      "download_count": 103,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:53Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-darwin-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 13983682,
       "digest": "sha256:21bca1e1c492c965867fce5197b0c2e8467393ea2ee11448a58ccd96da5177f4",
-      "download_count": 118,
+      "download_count": 189,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:52Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-darwin-arm64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 14483626,
       "digest": "sha256:0d794198af23b78faee0775084793f8454dd566fbfdcde683b3e7b02f786cb6b",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-26T15:06:44Z",
       "updated_at": "2026-12-26T15:06:45Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-freebsd-amd64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 14155946,
       "digest": "sha256:c5b5cea07bad1838fe368723d572215b4f84345cc89854a7f586b1d74b6dd5bb",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-26T15:06:44Z",
       "updated_at": "2026-12-26T15:06:46Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-freebsd-arm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 13435050,
       "digest": "sha256:76125f6ce094f10e15a8414c08b65403a17a66c5500a425540e712350330bfb8",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-26T15:06:45Z",
       "updated_at": "2026-12-26T15:06:46Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-freebsd-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 14528672,
       "digest": "sha256:a6676a888f5708b22b80b85eababe671ab069072a91fae6e237fdfc1479675f8",
-      "download_count": 1305,
+      "download_count": 2074,
       "created_at": "2026-12-26T15:06:46Z",
       "updated_at": "2026-12-26T15:06:47Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-linux-amd64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 14155936,
       "digest": "sha256:dfcd965b45a119fcd8c3cd0207fcef13841ae86f21a8343ec097c4df8e244ad0",
-      "download_count": 27,
+      "download_count": 34,
       "created_at": "2026-12-26T15:06:46Z",
       "updated_at": "2026-12-26T15:06:48Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-linux-arm"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 13566112,
       "digest": "sha256:72e55dd09bb38325e2ca1cd7e36c72705737e1113e617bd0a766be1fc2f5a12d",
-      "download_count": 124,
+      "download_count": 185,
       "created_at": "2026-12-26T15:06:47Z",
       "updated_at": "2026-12-26T15:06:55Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-linux-arm64"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 15110416,
       "digest": "sha256:5d464e9f6eecfa1ef8ffc30d3d1673fdb7b5bacacfdf801354e0510dd4c3536f",
-      "download_count": 1721,
+      "download_count": 2476,
       "created_at": "2026-12-26T15:06:47Z",
       "updated_at": "2026-12-26T15:06:59Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-windows-amd64.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 13839632,
       "digest": "sha256:f0df4f56be58a8a11722b9a69de4242d70873ed9d54aa0341912431609cb92d8",
-      "download_count": 37,
+      "download_count": 56,
       "created_at": "2026-12-26T15:06:48Z",
       "updated_at": "2026-12-26T15:06:50Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-windows-arm64.exe"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 154938,
       "digest": "sha256:a926134beaacc877151f99c2f1bd274769d42d56833de7f27a958db4f0e9a4c2",
-      "download_count": 1983,
+      "download_count": 2916,
       "created_at": "2026-12-26T15:06:48Z",
       "updated_at": "2026-12-26T15:06:48Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/themes.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 8,
       "digest": "sha256:d5883625f484bc6fda64722fbe783fece6e03909a6e70768ff60a2337a6b8d6f",
-      "download_count": 897,
+      "download_count": 1487,
       "created_at": "2026-12-26T15:06:43Z",
       "updated_at": "2026-12-26T15:06:43Z",
       "browser_download_url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/version.txt"
