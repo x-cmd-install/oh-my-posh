@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v33.6.1` (2026-12-26)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 23,928 · **Forks**: 2,819 · **Open issues**: 2,636 · **Contributors**: 511
+- **Stars**: 23,930 · **Forks**: 2,820 · **Open issues**: 2,637 · **Contributors**: 511
 
 ## Totals (cumulative)
 
-- **Releases**: 1640 · **Merged PRs**: 3686 · **Open PRs**: 10 · **Closed issues**: 2634 · **Open issues**: 2 · **Commits**: 5698
+- **Releases**: 1640 · **Merged PRs**: 3687 · **Open PRs**: 14 · **Closed issues**: 2634 · **Open issues**: 3 · **Commits**: 5699
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 7 | 48 | 9 | 4 | 2 | 63 |
-| last60d | 2026-10-29 | 16 | 96 | 10 | 23 | 2 | 129 |
-| 90d | 2026-09-29 | 23 | 136 | 10 | 29 | 2 | 182 |
-| last180d | 2026-07-01 | 78 | 304 | 10 | 89 | 2 | 524 |
-| 360d | 2026-01-02 | 100 | 564 | 10 | 202 | 2 | 871 |
-| last720d | 2025-01-07 | 100 | 996 | 10 | 573 | 2 | 1644 |
+| 30d | 2026-11-29 | 7 | 49 | 13 | 3 | 3 | 0 |
+| last60d | 2026-10-30 | 16 | 97 | 14 | 22 | 3 | 0 |
+| 90d | 2026-09-30 | 23 | 136 | 14 | 29 | 3 | 0 |
+| last180d | 2026-07-02 | 77 | 303 | 14 | 89 | 3 | 0 |
+| 360d | 2026-01-03 | 100 | 556 | 14 | 198 | 3 | 0 |
+| last720d | 2025-01-08 | 100 | 995 | 14 | 573 | 3 | 1644 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for oh-my-posh lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:35:20Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:17:08Z._
