@@ -2,9 +2,9 @@
   srcname: oh-my-posh
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.2
-  origversion: 33.4.2-1
-  status: outdated
+  version: 33.6.1
+  origversion: 33.6.1-1
+  status: newest
   summary: A prompt theme engine for any shell.
   maintainers:
     - wszqkzqk@aur
@@ -14,8 +14,8 @@
   srcname: oh-my-posh-bin
   binname: oh-my-posh-bin
   visiblename: oh-my-posh-bin
-  version: 33.4.4
-  origversion: 33.4.4-1
+  version: 33.6.1
+  origversion: 33.6.1-1
   status: newest
   summary: A prompt theme engine for any shell.
   maintainers:
@@ -37,9 +37,9 @@
 - repo: chocolatey
   binname: oh-my-posh
   visiblename: Oh-My-Posh
-  version: 33.4.2
+  version: 33.6.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Oh my Posh is a custom prompt engine for any shell that has the ability to adjust the prompt string with a function or variable.
 - repo: fedora_42
   subrepo: updates
@@ -140,7 +140,7 @@
 - repo: homebrew
   srcname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.4
+  version: 33.6.1
   origversion: null
   status: newest
   summary: Prompt theme engine for any shell
@@ -155,9 +155,9 @@
   srcname: sysutils/oh-my-posh
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.2
+  version: 33.6.1
   origversion: null
-  status: outdated
+  status: newest
   summary: A prompt theme engine for any shell.
   maintainers:
     - herbygillot@github
@@ -170,9 +170,9 @@
   srcname: mingw-w64-oh-my-posh
   binname: mingw-w64-clang-x86_64-oh-my-posh
   visiblename: mingw-w64-clang-x86_64-oh-my-posh
-  version: 33.4.2
-  origversion: 33.4.2-1
-  status: outdated
+  version: 33.6.1
+  origversion: 33.6.1-1
+  status: newest
   summary: A prompt theme engine for any shell (mingw-w64)
   licenses:
     - spdx:MIT
@@ -180,9 +180,9 @@
   srcname: mingw-w64-oh-my-posh
   binname: mingw-w64-clang-aarch64-oh-my-posh
   visiblename: mingw-w64-clang-aarch64-oh-my-posh
-  version: 33.4.2
-  origversion: 33.4.2-1
-  status: outdated
+  version: 33.6.1
+  origversion: 33.6.1-1
+  status: newest
   summary: A prompt theme engine for any shell (mingw-w64)
   licenses:
     - spdx:MIT
@@ -190,9 +190,9 @@
   srcname: mingw-w64-oh-my-posh
   binname: mingw-w64-ucrt-x86_64-oh-my-posh
   visiblename: mingw-w64-ucrt-x86_64-oh-my-posh
-  version: 33.4.2
-  origversion: 33.4.2-1
-  status: outdated
+  version: 33.6.1
+  origversion: 33.6.1-1
+  status: newest
   summary: A prompt theme engine for any shell (mingw-w64)
   licenses:
     - spdx:MIT
@@ -271,9 +271,9 @@
 - repo: nix_unstable
   srcname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.1
+  version: 33.6.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Prompt theme engine for any shell
   maintainers:
     - lucperkins@gmail.com
@@ -284,8 +284,8 @@
   srcname: oh-my-posh-git
   binname: oh-my-posh-git
   visiblename: oh-my-posh-git
-  version: 495a3c0e
-  origversion: 495a3c0e-2
+  version: f148a8d4
+  origversion: f148a8d4-2
   status: rolling
   summary: A prompt theme engine for any shell
   maintainers:
@@ -318,9 +318,9 @@
   srcname: shells/oh-my-posh
   binname: oh-my-posh
   visiblename: shells/oh-my-posh
-  version: 33.4.2
-  origversion: 33.4.2nb1
-  status: outdated
+  version: 33.6.1
+  origversion: null
+  status: newest
   summary: Prompt theme engine for any shell
   maintainers:
     - pin@netbsd.org
@@ -330,7 +330,7 @@
   subrepo: main
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.4
+  version: 33.6.1
   origversion: null
   status: newest
   licenses:
@@ -338,7 +338,7 @@
 - repo: t2
   srcname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.2
+  version: 33.4.4
   origversion: null
   status: outdated
   summary: Shell prompt theme engine
@@ -352,7 +352,7 @@
   srcname: oh-my-posh
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.4
+  version: 33.6.1
   origversion: null
   status: newest
   summary: A prompt theme engine for any shell.
@@ -362,9 +362,9 @@
   srcname: oh-my-posh
   binname: oh-my-posh
   visiblename: oh-my-posh
-  version: 33.4.2
-  origversion: 33.4.2-1
-  status: outdated
+  version: 33.6.1
+  origversion: 33.6.1-1
+  status: newest
   summary: A prompt theme engine for any shell.
   maintainers:
     - wszqkzqk@aur
